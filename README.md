@@ -1,1 +1,3 @@
 # azuredeploy
+
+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
